@@ -37,7 +37,7 @@ RUN mkdir -p /opt/minecraft/server /opt/minecraft/defaults /data && \
     chown -R 999:999 /opt/minecraft /data
 
 # Copy local archive into the container instead of downloading over network
-COPY bedrock-server-1.26.62.1.zip /tmp/bedrock-server.zip
+COPY bedrock-server-1.26.70.3.zip /tmp/bedrock-server.zip
 
 RUN set -eu; \
     unzip -tq /tmp/bedrock-server.zip; \
